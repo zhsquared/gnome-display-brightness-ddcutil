@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<interface domain="display-brightness-ddcutil">
-  <template class="ShortcutWidget" parent="GtkStack">
+<interface domain="monitor-control">
+  <template class="MonitorControlShortcutWidget" parent="GtkStack">
     <property name="hhomogeneous">False</property>
     <signal name="notify::keybinding" handler="onKeybindingChanged" swapped="no"/>
     <child>
@@ -23,7 +23,7 @@
             <property name="spacing">12</property>
             <child>
               <object class="GtkShortcutLabel" id="shortcut_label">
-                <property name="accelerator" bind-source="ShortcutWidget" bind-property="keybinding"/>
+                <property name="accelerator" bind-source="MonitorControlShortcutWidget" bind-property="keybinding"/>
                 <style>
                   <class name="flat"/>
                 </style>

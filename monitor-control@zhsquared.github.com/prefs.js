@@ -7,7 +7,7 @@ import {gettext as _, ExtensionPreferences} from 'resource:///org/gnome/Shell/Ex
 import * as ShortcutWidget from './shortcut.js';
 
 const PrefsWidget = GObject.registerClass({
-    GTypeName: 'PrefsWidget',
+    GTypeName: 'MonitorControlPrefsWidget',
     Template: GLib.Uri.resolve_relative(import.meta.url, './ui/prefs.ui', GLib.UriFlags.NONE),
     InternalChildren: [
         'show_all_slider_row',

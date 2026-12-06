@@ -7,7 +7,7 @@ import {gettext as _} from 'resource:///org/gnome/Shell/Extensions/js/extensions
 import * as Convenience from './conveniencePref.js';
 
 const ShortcutWidget = GObject.registerClass({
-    GTypeName: 'ShortcutWidget',
+    GTypeName: 'MonitorControlShortcutWidget',
     Template: GLib.Uri.resolve_relative(import.meta.url, './ui/shortcut.ui', GLib.UriFlags.NONE),
     InternalChildren: [
         'set_button',

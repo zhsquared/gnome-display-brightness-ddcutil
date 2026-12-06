@@ -1,10 +1,10 @@
 {
-    "name": "Brightness control using ddcutil",
+    "name": "Monitor Control",
     "description": "Brightness control for all the monitors detected by ddcutil\nThis tool uses ddcutil as backend for communication with your display.\n\nRead setup instructions from: https://github.com/daitj/gnome-display-brightness-ddcutil/blob/master/README.md",
-    "uuid": "display-brightness-ddcutil@themightydeity.github.com",
-    "url": "https://github.com/daitj/gnome-display-brightness-ddcutil",
-    "settings-schema": "org.gnome.shell.extensions.display-brightness-ddcutil",
-    "gettext-domain": "display-brightness-ddcutil",
+    "uuid": "monitor-control@zhsquared.github.com",
+    "url": "https://github.com/zhsquared/gnome-display-brightness-ddcutil",
+    "settings-schema": "org.gnome.shell.extensions.monitor-control",
+    "gettext-domain": "monitor-control",
     "version": 56,
     "shell-version": [
         "45", "46", "47", "48"

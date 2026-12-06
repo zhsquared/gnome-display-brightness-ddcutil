@@ -9,31 +9,31 @@ build: schemas
 		--extra-source=conveniencePref.js \
 		--extra-source=indicator.js \
 		--extra-source=shortcut.js \
-		./display-brightness-ddcutil@themightydeity.github.com/ \
+		./monitor-control@zhsquared.github.com/ \
 		--out-dir=./dist
 
 install:
 	gnome-extensions install \
 		--force \
-		"./dist/display-brightness-ddcutil@themightydeity.github.com.shell-extension.zip"
+		"./dist/monitor-control@zhsquared.github.com.shell-extension.zip"
 
 pot:
-	mkdir -p "./display-brightness-ddcutil@themightydeity.github.com/po"
+	mkdir -p "./monitor-control@zhsquared.github.com/po"
 	xgettext \
 		--from-code=UTF-8 \
-		--output="./display-brightness-ddcutil@themightydeity.github.com/po/display-brightness-ddcutil.pot" \
-		"./display-brightness-ddcutil@themightydeity.github.com/ui/"* \
-		"./display-brightness-ddcutil@themightydeity.github.com/extension.js" \
-		"./display-brightness-ddcutil@themightydeity.github.com/shortcut.js"
+		--output="./monitor-control@zhsquared.github.com/po/monitor-control.pot" \
+		"./monitor-control@zhsquared.github.com/ui/"* \
+		"./monitor-control@zhsquared.github.com/extension.js" \
+		"./monitor-control@zhsquared.github.com/shortcut.js"
 
 update-po:
-	for po_file in "./display-brightness-ddcutil@themightydeity.github.com/po/"*.po; do \
-		msgmerge --update "$$po_file" "display-brightness-ddcutil@themightydeity.github.com/po/display-brightness-ddcutil.pot"; \
+	for po_file in "./monitor-control@zhsquared.github.com/po/"*.po; do \
+		msgmerge --update "$$po_file" "monitor-control@zhsquared.github.com/po/monitor-control.pot"; \
 	done
 
 schemas:
-	glib-compile-schemas ./display-brightness-ddcutil@themightydeity.github.com/schemas
+	glib-compile-schemas ./monitor-control@zhsquared.github.com/schemas
 
 clean:
-	rm -f "./dist/display-brightness-ddcutil@themightydeity.github.com.shell-extension.zip"
-	rm -f "./display-brightness-ddcutil@themightydeity.github.com/schemas/gschemas.compiled"
+	rm -f "./dist/monitor-control@zhsquared.github.com.shell-extension.zip"
+	rm -f "./monitor-control@zhsquared.github.com/schemas/gschemas.compiled"

@@ -101,7 +101,7 @@ export default class DDCUtilBrightnessControlExtension extends Extension {
             if (this.settings.get_int('button-location') === 0) {
                 brightnessLog(this.settings, 'Adding to panel');
                 mainMenuButton = new StatusAreaBrightnessMenu(this.settings);
-                Main.panel.addToStatusArea('DDCUtilBrightnessSlider', mainMenuButton, 0, 'right');
+                Main.panel.addToStatusArea('MonitorControlBrightnessSlider', mainMenuButton, 0, 'right');
             } else {
                 brightnessLog(this.settings, 'Adding to system menu');
                 mainMenuButton = new SystemMenuBrightnessMenu(this.settings);
@@ -662,7 +662,6 @@ export default class DDCUtilBrightnessControlExtension extends Extension {
                 brightnessLog(this.settings, `${ddcutilDetectCacheFile} cache file reading error`);
             }
         });
-        spawnWithCallback(this.settings, ['cat', ddcutilDetectCacheFile], stdout => { });
     }
 
     settingsToJSObject() {

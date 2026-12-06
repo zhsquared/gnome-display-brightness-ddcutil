@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<schemalist gettext-domain="display-brightness-ddcutil">
-  <schema id="org.gnome.shell.extensions.display-brightness-ddcutil"
-    path="/org/gnome/shell/extensions/display-brightness-ddcutil/">
+<schemalist gettext-domain="monitor-control">
+  <schema id="org.gnome.shell.extensions.monitor-control"
+    path="/org/gnome/shell/extensions/monitor-control/">
     <key type="b" name="show-all-slider">
       <default>false</default>
       <summary>Enables the All Slider</summary>
